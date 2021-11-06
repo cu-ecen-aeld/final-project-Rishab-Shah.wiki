@@ -1,4 +1,4 @@
-Welcome to the final-project-Rishab-Shah wiki!
+Welcome to the final-project-Rishab-Shah wiki!  
 Redirecting link to Dhruv's repository for convenience.
 
 # Project Overview
