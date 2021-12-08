@@ -1,7 +1,7 @@
 ## Overview: <br> 
 	 * This page provides an overview of work done by Rishab Shah in AESD Final Project - Health Monitoring System
 ## Video Link:<br> 
-	 * Link: <br>
+[Link to Project Video](https://drive.google.com/file/d/1lTasZAMR3vrqRyqHv8jKZ9AR6WonrP2z/view?usp=sharing)
 ## Video Outline: <br> 
 	 * Setup the required Yocto environment on Raspberry pi 3 b+.  
 	 * Setup the required Wifi, SSH configuration to enable wifi support for the Raspberry pi 3b+. Automated the process to configure wifi and connect to the required wifi network at boot.
