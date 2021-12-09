@@ -1,19 +1,24 @@
 ## Overview: <br> 
  * This page provides an overview of work done by Rishab Shah in AESD Final Project - Health Monitoring System
+
 ## Video Link:<br> 
  * [Link to Project Video](https://drive.google.com/file/d/1lTasZAMR3vrqRyqHv8jKZ9AR6WonrP2z/view?usp=sharing)
+
 ## Video Outline: <br> 
  * Setup the required Yocto environment on Raspberry pi 3 b+.  
- * Setup the required Wifi, SSH configuration to enable wifi support for the Raspberry pi 3b+. Automated the process to configure wifi and connect to the required wifi network at boot.
+ * Setup the required Wifi, SSH configuration to enable wifi support for the Raspberry pi 3b+. 
  * Researched and enabled the I2C support for a yocto environment and autoload the I2C module at boot.  
  * Interfaced the user-space application for the MLX90614 non-contact temperature sensor and created the recipe for adding the package to the image.
  * Developed the client code as a part of the server-client communication. Incorporated data processing in client code to display the values only when the person is near-by sensor. 
+ * Project demonstration 
+
 ## Challenges: <br> 
  * Understanding the yocto build system to bring-up the raspberry-pi.
  * Making use of BMAP tool as the system did not boot up when it was flashed using DD tool.
  * Getting the I2C based non-contact temperature sensor up and running.
- * Setting up the yocto recipe for a reference using file based approach as opposed to the github based repo.
+ * Setting up the yocto recipe for a reference using file based approach as opposed to the github based repo for automation of wifi configuration at boot.
  * Setting up the client side network using the correct IP address.
+
 ## Lessons Learned: <br> 
  * I prepared the SD card for a hardware (R-pi) for first time and grasped the idea of building a customized embedded linux system.
  * I learnt about the agile methodology, markdown language and how the scrum system works as well as usage of github in issue tracking.
